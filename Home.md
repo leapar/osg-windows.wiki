@@ -1,19 +1,19 @@
 ## 代码准备
 
 下载：
-https://github.com/madler/zlib/tree/v1.2.7
-https://github.com/winlibs/libpng
-https://sourceforge.net/projects/libjpeg-turbo/files/2.0.0/
+https://github.com/madler/zlib/tree/v1.2.7  
+https://github.com/winlibs/libpng  
+https://sourceforge.net/projects/libjpeg-turbo/files/2.0.0/  
 
 ## 下载
 安装 https://www.autodesk.com/developer-network/platform-technologies/fbx-sdk-2018-1-1
 
 ## 编译
 
-打开libpng-libpng-1.6.34\projects\visualc71，配置64位，编译出LIB Release，得到两个 文件：
+打开libpng-libpng-1.6.34\projects\visualc71，配置64位，编译出LIB Release，得到两个 文件：  
 
-libpng.lib
-zlib.lib
+libpng.lib  
+zlib.lib  
 
 ## 配置环境
 1. 创建文件夹3part
