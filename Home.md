@@ -27,3 +27,13 @@ zlib.lib
 9. 配置cmake的CMAKE_INCLUDE_PATH到3part\include
 10. 配置cmake的CMAKE_LIBRARY_PATH到3part\lib
 11. 配置fbx
+```sh
+fbx_dir=F:/Program Files/Autodesk/FBX/FBX SDK/2018.1.1
+fbx_include_dir=F:/Program Files/Autodesk/FBX/FBX SDK/2018.1.1/include
+fbx_library=F:/Program Files/Autodesk/FBX/FBX SDK/2018.1.1/lib/2013/x64/release
+fbx_library_debug=F:/Program Files/Autodesk/FBX/FBX SDK/2018.1.1lib/2013/x64/debug
+
+```
+
+## cmake configure & generate & openproject
+
